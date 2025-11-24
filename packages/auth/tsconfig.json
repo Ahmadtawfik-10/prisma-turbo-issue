@@ -1,0 +1,12 @@
+{
+  "extends": "@proj/typescript-config/base.json",
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "test"],
+  "compilerOptions": {
+    "outDir": "./dist"
+    // "types": ["node"]
+    // The "types" option controls which @types/* packages TypeScript automatically includes.
+    // If "types" is not specified: TypeScript automatically includes all @types/* packages found in node_modules/@types/.
+    // If "types" is specified: TypeScript only includes the types you list.
+  }
+}
